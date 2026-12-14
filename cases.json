@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Pearl millet after a late monsoon",
+    "country": "India", "region": "Bikaner, Rajasthan", "crop": "Pearl millet", "stage": "Planning", "priority": "Planting",
+    "question": "The monsoon arrived late and I have no irrigation. What should I check before sowing in August?",
+    "source": "ICAR field trial in Bikaner", "url": "https://epubs.icar.org.in/index.php/AAZ/article/view/134111",
+    "actions": [["Check moisture in the seedbed after rain.", "An isolated shower can leave too little moisture for even establishment."], ["Ask the district extension office about the remaining sowing window and locally recommended early varieties.", "A Bikaner trial found lower yields with later sowing. The remaining season and soil moisture matter."]]
+  },
+  {
+    "name": "Saving irrigation water in rice",
+    "country": "India", "region": "Thanjavur, Tamil Nadu", "crop": "Transplanted lowland rice", "stage": "Vegetative", "priority": "Water",
+    "question": "I control my inlet and drain. How can I reduce irrigation without stressing the rice?",
+    "source": "Tamil Nadu Agricultural University", "url": "https://agritech.tnau.ac.in/agriculture/agri_cropproduction_cereals_rice_tranpudlow_mainfield_water_mgmt.html",
+    "actions": [["Ask your extension officer whether safe alternate wetting and drying suits your field.", "Controlled irrigation and drainage let you manage drying and re-flooding."], ["Use a field water tube to monitor water below the surface and check the local schedule around flowering.", "The tube makes water level visible, and water stress around flowering can reduce yield."]]
+  },
+  {
+    "name": "Scouting maize for fall armyworm",
+    "country": "Ghana", "region": "Tamale, Northern Region", "crop": "Maize", "stage": "Vegetative", "priority": "Pests",
+    "question": "Young maize has ragged leaves and material like sawdust in the whorl. How should I investigate?",
+    "source": "FAO and Government of Ghana", "url": "https://www.fao.org/ghana/news/detail/FAO-Partners-with-Government-of-Ghana-to-stem-the-menace-of-Fall-Armyworm/en",
+    "actions": [["Inspect whorls on plants in multiple parts of the field and look for live larvae.", "Leaf damage alone cannot confirm the cause, and scouting several areas shows how widespread it is."], ["Share photos and the fraction of plants affected with a local extension officer.", "Local identification and integrated pest management guidance can help you decide whether intervention is warranted."]]
+  },
+  {
+    "name": "Keeping stored maize dry",
+    "country": "Ghana", "region": "Techiman, Bono East", "crop": "Maize grain", "stage": "Postharvest", "priority": "Storage",
+    "question": "How do I prepare grain for storage in hermetic bags through the rainy season?",
+    "source": "Guide for Sustainable Maize Production in Ghana", "url": "https://cgspace.cgiar.org/server/api/core/bitstreams/40fbec24-8696-4f7d-b2d1-f6ade042ac7a/content#page=42",
+    "actions": [["Dry and sort the grain before bagging. Verify storage moisture with a meter or extension service.", "Sealing grain while it is damp traps moisture and can allow mould to develop."], ["Seal intact bags and store them off the floor in a dry, protected space.", "Keeping the liners intact preserves the airtight seal and protects against moisture and pests."]]
+  },
+  {
+    "name": "Assessing flea beetle damage",
+    "country": "Canada", "region": "Moose Jaw, Saskatchewan", "crop": "Canola", "stage": "Seedling", "priority": "Pests",
+    "question": "Canola cotyledons have shot holes. What should I scout before deciding whether to act?",
+    "source": "Government of Saskatchewan flea beetle guide", "url": "https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/insects/flea-beetle-management-for-canola-rapeseed-and-mustard-in-the-northern-great-plains",
+    "actions": [["Check cotyledons and first true leaves at the field edge and further inside; look for active beetles.", "Damage can be concentrated at the edges, and old feeding alone does not establish current risk."], ["Estimate leaf area lost and compare it with provincial action guidance.", "The provincial guide uses 25% defoliation with beetles present as an action threshold, with growing conditions also relevant."]]
+  },
+  {
+    "name": "Checking soil before spring wheat seeding",
+    "country": "Canada", "region": "Swift Current, Saskatchewan", "crop": "Spring wheat", "stage": "Planning", "priority": "Planting",
+    "question": "The air is warm but mornings are frosty. What should I measure before seeding wheat?",
+    "source": "Government of Saskatchewan soil temperature guide", "url": "https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/soils-fertility-and-nutrients/soil-temperatures-and-seeding",
+    "actions": [["Measure temperature at seeding depth in representative areas of the field.", "Soil can remain cold when afternoon air warms up. Provincial guidance gives about 4–5 °C as a starting point for wheat."], ["Check soil moisture and whether equipment can travel without damaging the seedbed.", "Temperature is only one part of whether a field is ready for seeding."]]
+  }
+]
