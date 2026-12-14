@@ -1,5 +1,11 @@
 .env
+.env.*
+!.env.example
 .streamlit/secrets.toml
 .venv/
 __pycache__/
-feedback.sqlite3*
+*.pyc
+*.sqlite3
+*.sqlite3-*
+validation-runs/
+.DS_Store
